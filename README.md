@@ -10,3 +10,7 @@ Personal portfolio website for **Muhammad Arham** (Age 18, NUST University Stude
 - `styles.css` — Responsive dark/light theme styling
 - `script.js` — Language filtering, search, code viewer, and project storage
 - `assets/portrait.jpg` — Profile portrait
+
+## Contact
+- **Email:** arhumindus9@gmail.com
+- **GitHub:** https://github.com/arham721
