@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Arham — Programmer Portfolio (C++, C, Python)</title>
+  <meta
+    name="description"
+    content="Portfolio of Muhammad Arham, 18-year-old NUST University student and programmer skilled in C++, C, and Python."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Muhammad Arham Home">
+        <span class="brand-bracket">&lt;</span>arham<span class="brand-accent">.dev</span><span class="brand-bracket">/&gt;</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Programs &amp; Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle color theme" title="Toggle Light / Dark Theme">
+          <span class="theme-icon" aria-hidden="true">☀</span>
+        </button>
+        <button id="menuToggle" class="icon-btn mobile-only" type="button" aria-label="Open navigation menu" aria-expanded="false">
+          ☰
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileNav" class="mobile-nav" hidden>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Programs &amp; Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero container">
+      <div class="hero-content">
+        <div class="status-pill">
+          <span class="status-dot" aria-hidden="true"></span>
+          NUST University Student &bull; Age 18
+        </div>
+
+        <h1 class="hero-title">
+          Hi, I'm <span class="gradient-text">Muhammad Arham</span>.
+        </h1>
+
+        <p class="hero-subtitle">
+          A programmer focused on building fast, reliable software and clean algorithms in
+          <strong>C++</strong>, <strong>C</strong>, and <strong>Python</strong>.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">Explore Programs &amp; Projects</a>
+          <button id="openAddModalHero" type="button" class="btn btn-secondary">
+            + Add New Program
+          </button>
+        </div>
+
+        <div class="hero-stats" aria-label="Profile highlights">
+          <div class="stat-card">
+            <span class="stat-value">18</span>
+            <span class="stat-label">Years Old</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value">NUST</span>
+            <span class="stat-label">University Student</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value">C++ / C / Py</span>
+            <span class="stat-label">Core Languages</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="portrait-frame">
+          <img
+            src="assets/portrait.jpg"
+            alt="Portrait of Muhammad Arham in a dark tailored suit"
+            class="portrait-img"
+          />
+          <div class="portrait-badge">
+            <div class="portrait-badge-title">Muhammad Arham</div>
+            <div class="portrait-badge-sub">Programmer &bull; NUST Student</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section container">
+      <div class="section-header">
+        <span class="section-kicker">01 / About Me</span>
+        <h2 class="section-title">Engineering from first principles</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="card about-card">
+          <p>
+            I'm <strong>Muhammad Arham</strong>, an 18-year-old student at
+            <strong>NUST (National University of Sciences &amp; Technology)</strong> with a strong
+            passion for low-level systems, problem solving, and clean code.
+          </p>
+          <p>
+            Working across <strong>C</strong>, <strong>C++</strong>, and <strong>Python</strong> lets me
+            move comfortably from memory-aware systems programming and object-oriented design to rapid
+            scripting, automation, and algorithmic problem solving.
+          </p>
+        </div>
+
+        <div class="card terminal-card" aria-label="Developer profile summary in terminal format">
+          <div class="terminal-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="terminal-title">arham_profile.cpp</span>
+          </div>
+          <pre class="terminal-code"><code><span class="tok-kw">struct</span> <span class="tok-type">Developer</span> {
+  <span class="tok-type">std::string</span> name = <span class="tok-str">"Muhammad Arham"</span>;
+  <span class="tok-kw">int</span> age = <span class="tok-num">18</span>;
+  <span class="tok-type">std::string</span> university = <span class="tok-str">"NUST"</span>;
+  <span class="tok-type">std::vector&lt;std::string&gt;</span> stack = {
+    <span class="tok-str">"C++"</span>, <span class="tok-str">"C"</span>, <span class="tok-str">"Python"</span>
+  };
+};</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section container">
+      <div class="section-header">
+        <span class="section-kicker">02 / Technical Stack</span>
+        <h2 class="section-title">Core Languages &amp; Capabilities</h2>
+      </div>
+
+      <div class="skills-grid">
+        <article class="card skill-card" data-lang="cpp">
+          <div class="skill-header">
+            <span class="lang-badge lang-cpp">C++</span>
+            <span class="skill-tag">Performance &amp; OOP</span>
+          </div>
+          <h3>C++ Programming</h3>
+          <p>
+            Strong command of modern C++, object-oriented architecture, STL containers &amp; algorithms,
+            templates, and competitive problem solving.
+          </p>
+          <ul class="skill-list">
+            <li>Object-Oriented Design &amp; RAII</li>
+            <li>Standard Template Library (STL)</li>
+            <li>Data Structures &amp; Algorithms</li>
+          </ul>
+        </article>
+
+        <article class="card skill-card" data-lang="c">
+          <div class="skill-header">
+            <span class="lang-badge lang-c">C</span>
+            <span class="skill-tag">Systems &amp; Memory</span>
+          </div>
+          <h3>C Programming</h3>
+          <p>
+            Solid foundation in procedural programming, pointers, manual memory allocation, file I/O,
+            structs, and close-to-hardware efficiency.
+          </p>
+          <ul class="skill-list">
+            <li>Pointers &amp; Dynamic Memory (malloc/free)</li>
+            <li>Linked Lists, Trees &amp; Custom Structures</li>
+            <li>Binary &amp; Text File Processing</li>
+          </ul>
+        </article>
+
+        <article class="card skill-card" data-lang="python">
+          <div class="skill-header">
+            <span class="lang-badge lang-python">Python</span>
+            <span class="skill-tag">Automation &amp; Tools</span>
+          </div>
+          <h3>Python Programming</h3>
+          <p>
+            Rapid application prototyping, CLI utilities, data parsing, algorithmic scripting, and clean
+            modular Python codebases.
+          </p>
+          <ul class="skill-list">
+            <li>CLI Utilities &amp; Task Automation</li>
+            <li>Data Parsing, JSON/CSV Pipelines</li>
+            <li>Clean Modular Scripting</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Programs & Projects Showcase -->
+    <section id="projects" class="section container">
+      <div class="section-header projects-header">
+        <div>
+          <span class="section-kicker">03 / Showcase</span>
+          <h2 class="section-title">Programs &amp; Projects</h2>
+          <p class="section-desc">
+            Inspect source snippets, filter by language, or add your own C++, C, and Python programs directly.
+          </p>
+        </div>
+
+        <div class="projects-toolbar-actions">
+          <button id="openAddModalBtn" type="button" class="btn btn-primary btn-sm">
+            + Add Program
+          </button>
+          <button id="exportJsonBtn" type="button" class="btn btn-ghost btn-sm" title="Export your projects list as JSON">
+            Export JSON
+          </button>
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-pills" role="tablist" aria-label="Filter projects by language">
+          <button type="button" class="filter-pill active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button type="button" class="filter-pill" data-filter="C++" role="tab" aria-selected="false">C++</button>
+          <button type="button" class="filter-pill" data-filter="C" role="tab" aria-selected="false">C</button>
+          <button type="button" class="filter-pill" data-filter="Python" role="tab" aria-selected="false">Python</button>
+        </div>
+
+        <div class="search-box">
+          <input
+            id="projectSearch"
+            type="search"
+            placeholder="Search programs or tags..."
+            aria-label="Search programs or tags"
+          />
+        </div>
+      </div>
+
+      <div id="projectsGrid" class="projects-grid"></div>
+      <p id="emptyState" class="empty-state" hidden>
+        No matching programs found. Try clearing your filter or add a new program!
+      </p>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section container">
+      <div class="card contact-card">
+        <div class="contact-info">
+          <span class="section-kicker">04 / Get In Touch</span>
+          <h2 class="section-title">Let's build something together</h2>
+          <p>
+            Open to university collaborations, coding challenges, open-source projects, and software internships.
+          </p>
+        </div>
+
+        <div class="contact-actions">
+          <div class="contact-item">
+            <span class="contact-label">Location</span>
+            <span class="contact-value">NUST University, Pakistan</span>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">Email</span>
+            <div class="copy-row">
+              <code id="emailDisplay">arham@example.com</code>
+              <button id="copyEmailBtn" type="button" class="btn btn-ghost btn-xs">Copy</button>
+            </div>
+          </div>
+          <div class="contact-links">
+            <a href="https://github.com/arham721" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub</a>
+            <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>&copy; <span id="year"></span> Muhammad Arham &bull; Built with HTML, CSS &amp; JavaScript</p>
+    <button id="resetProjectsBtn" type="button" class="link-btn">Reset Sample Projects</button>
+  </footer>
+
+  <!-- Code & Program Detail Modal -->
+  <dialog id="codeModal" class="modal" aria-labelledby="modalTitle">
+    <div class="modal-inner">
+      <div class="modal-header">
+        <div>
+          <span id="modalLangBadge" class="lang-badge">C++</span>
+          <h3 id="modalTitle" class="modal-title">Program Title</h3>
+        </div>
+        <button id="closeCodeModal" type="button" class="icon-btn" aria-label="Close modal">✕</button>
+      </div>
+
+      <p id="modalDesc" class="modal-desc"></p>
+      <div id="modalTags" class="project-tags"></div>
+
+      <div class="code-viewer">
+        <div class="code-viewer-bar">
+          <span id="modalFilename" class="code-filename">main.cpp</span>
+          <button id="copyCodeBtn" type="button" class="btn btn-ghost btn-xs">Copy Code</button>
+        </div>
+        <pre class="code-pre"><code id="modalCode"></code></pre>
+      </div>
+
+      <div class="modal-footer">
+        <a id="modalRepoLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" hidden>Open GitHub Repo</a>
+        <button id="deleteProjectBtn" type="button" class="btn btn-danger btn-sm">Delete Program</button>
+        <button id="closeCodeModalFooter" type="button" class="btn btn-secondary btn-sm">Close</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Add New Program / Project Modal -->
+  <dialog id="addModal" class="modal" aria-labelledby="addModalTitle">
+    <form id="addProjectForm" class="modal-inner">
+      <div class="modal-header">
+        <h3 id="addModalTitle" class="modal-title">Add Program / Project</h3>
+        <button id="closeAddModal" type="button" class="icon-btn" aria-label="Close modal">✕</button>
+      </div>
+
+      <div class="form-grid">
+        <label class="form-field">
+          <span>Project / Program Name *</span>
+          <input id="inputTitle" type="text" required placeholder="e.g., Dijkstra Route Finder" />
+        </label>
+
+        <label class="form-field">
+          <span>Language *</span>
+          <select id="inputLanguage" required>
+            <option value="C++">C++</option>
+            <option value="C">C</option>
+            <option value="Python">Python</option>
+          </select>
+        </label>
+      </div>
+
+      <label class="form-field">
+        <span>Filename</span>
+        <input id="inputFilename" type="text" placeholder="e.g., dijkstra.cpp" />
+      </label>
+
+      <label class="form-field">
+        <span>GitHub Repo URL (optional)</span>
+        <input id="inputRepoUrl" type="url" placeholder="https://github.com/arham721/..." />
+      </label>
+
+      <label class="form-field">
+        <span>Short Description *</span>
+        <textarea id="inputDesc" rows="2" required placeholder="What does this program do and what did you learn?"></textarea>
+      </label>
+
+      <label class="form-field">
+        <span>Tags (comma-separated)</span>
+        <input id="inputTags" type="text" placeholder="e.g., Algorithms, Graphs, STL" />
+      </label>
+
+      <label class="form-field">
+        <span>Source Code Snippet *</span>
+        <textarea id="inputCode" rows="7" class="mono-input" required placeholder="// Paste your C++, C, or Python code here"></textarea>
+      </label>
+
+      <div class="modal-footer">
+        <button id="cancelAddModal" type="button" class="btn btn-ghost btn-sm">Cancel</button>
+        <button type="submit" class="btn btn-primary btn-sm">Save to Portfolio</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
